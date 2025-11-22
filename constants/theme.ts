@@ -1,30 +1,50 @@
 import { Platform } from "react-native";
 
-const tintColorLight = "#007AFF";
-const tintColorDark = "#0A84FF";
+const tintColorLight = "#2563EB";
+const tintColorDark = "#3B82F6";
 
 export const Colors = {
   light: {
-    text: "#11181C",
+    text: "#111827",
+    textSecondary: "#6B7280",
     buttonText: "#FFFFFF",
-    tabIconDefault: "#687076",
+    tabIconDefault: "#9CA3AF",
     tabIconSelected: tintColorLight,
-    link: "#007AFF",
-    backgroundRoot: "#FFFFFF", // Elevation 0
-    backgroundDefault: "#F2F2F2", // Elevation 1
-    backgroundSecondary: "#E6E6E6", // Elevation 2
-    backgroundTertiary: "#D9D9D9", // Elevation 3
+    link: "#2563EB",
+    primary: "#2563EB",
+    secondary: "#10B981",
+    accent: "#F59E0B",
+    error: "#EF4444",
+    border: "#E5E7EB",
+    backgroundRoot: "#FFFFFF",
+    backgroundDefault: "#F3F4F6",
+    backgroundSecondary: "#E5E7EB",
+    backgroundTertiary: "#D1D5DB",
+    youtube: "#FF0000",
+    instagram: "#E1306C",
+    facebook: "#1877F2",
+    tiktok: "#000000",
   },
   dark: {
-    text: "#ECEDEE",
+    text: "#F9FAFB",
+    textSecondary: "#9CA3AF",
     buttonText: "#FFFFFF",
-    tabIconDefault: "#9BA1A6",
+    tabIconDefault: "#6B7280",
     tabIconSelected: tintColorDark,
-    link: "#0A84FF",
-    backgroundRoot: "#1F2123", // Elevation 0
-    backgroundDefault: "#2A2C2E", // Elevation 1
-    backgroundSecondary: "#353739", // Elevation 2
-    backgroundTertiary: "#404244", // Elevation 3
+    link: "#3B82F6",
+    primary: "#3B82F6",
+    secondary: "#10B981",
+    accent: "#F59E0B",
+    error: "#EF4444",
+    border: "#374151",
+    backgroundRoot: "#1F2937",
+    backgroundDefault: "#374151",
+    backgroundSecondary: "#4B5563",
+    backgroundTertiary: "#6B7280",
+    youtube: "#FF0000",
+    instagram: "#E1306C",
+    facebook: "#1877F2",
+    tiktok: "#FFFFFF",
   },
 };
 
